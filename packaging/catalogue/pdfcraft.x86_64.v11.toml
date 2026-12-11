@@ -1,5 +1,6 @@
 id              = "pdfcraft"
 version         = "0.22.0"
+revision         = 2
 summary         = "PDF viewer and editor: annotate, fill forms, organise pages, sign, export"
 category        = "office/misc"
 license         = "MIT OR Apache-2.0"
@@ -50,8 +51,8 @@ id   = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-pdfcraft"
-revision   = "v0.22.0"
-archive    = "PdfCraft-0.22.0-source.zip"
+revision   = "v0.22.0-r2"
+archive    = "PdfCraft-0.22.0-r2-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

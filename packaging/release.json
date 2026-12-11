@@ -2,7 +2,7 @@
   "name": "PdfCraft",
   "version": "0.22.0",
   "release": "0.22.0",
-  "revision": 1,
+  "revision": 2,
   "revision_programs": "rebuilt",
   "upstream_version": "0.22.0 (tag v0.22.0, ac140f80)",
   "drawer": "PdfCraft",
@@ -11,7 +11,7 @@
     "GUI_RENDERER=AUTO"
   ],
   "icon_source": "work:assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png",
-  "source_archive": "PdfCraft-0.22.0-r1-source.zip",
+  "source_archive": "PdfCraft-0.22.0-r2-source.zip",
   "source_archive_exclude": [
     "AGENTS.md",
     "CLAUDE.md",
