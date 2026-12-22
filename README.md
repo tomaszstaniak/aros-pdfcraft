@@ -4,19 +4,19 @@ An AROS port of [PdfCraft](https://github.com/storytold/pdfcraft), a PDF viewer 
 
 ## Download and run
 
-[Download 0.22.0](https://github.com/tomaszstaniak/aros-pdfcraft/releases/tag/v0.22.0) for one of these systems, or install `pdfcraft` with arospkg:
+[Download 0.22.0 (revision 2)](https://github.com/tomaszstaniak/aros-pdfcraft/releases/tag/v0.22.0-r2) for one of these systems, or install `pdfcraft` with arospkg:
 
 | Package | System |
 |---|---|
-| `PdfCraft-0.22.0-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
-| `PdfCraft-0.22.0-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-06 or later) |
-| `PdfCraft-0.22.0-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (mainline nightly 2026-11-06 or later) |
+| `PdfCraft-0.22.0-r2-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
+| `PdfCraft-0.22.0-r2-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-24 or later) |
+| `PdfCraft-0.22.0-r2-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (nightly 2026-11-24 or later) |
 
 Each package runs only on the system it was built for and includes PdfCraft and `pdfcraft-cli`. Unpack the archive anywhere writable and double-click the PdfCraft icon; from a Shell, run `PdfCraft [file]`. The program takes the stack it needs itself. `ReadMe.txt` in the drawer describes installation, the command line, the clipboard and the interface renderer.
 
 ## Known limitations
 
-There is no printing and no text recognition (OCR). Changes of the whole window, such as scrolling and zooming, redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](docs/releases/v0.22.0.md) list the rest.
+There is no printing and no text recognition (OCR). Changes of the whole window, such as scrolling and zooming, redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](packaging/RELEASE-NOTES.md) list the rest.
 
 ## Build from source
 
